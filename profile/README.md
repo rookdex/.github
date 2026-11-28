@@ -2,12 +2,13 @@
   <a href="https://rookdex.app"><img src="https://rookdex.app/og.png" alt="Rookdex, the open-source GTA VI companion" width="640"></a>
 </p>
 
-Rookdex is a free, open-source companion site for GTA VI. Track what you find as you play, in English or Norwegian. It installs like an app, works offline and needs no account.
+Rookdex is a free, open-source companion site for GTA VI, in English and Norwegian. Track what you find as you play and see what's actually confirmed. It installs like an app, works offline and needs no account.
 
 **Use it:** [rookdex.app](https://rookdex.app) · **Code:** [rookdex/rookdex](https://github.com/rookdex/rookdex)
 
-- Your progress stays on your device. No sign-up, no trackers.
-- Ready for launch day: 19 November 2026, PS5 and Xbox Series.
+- **Tracker and dashboard:** animals, vehicles, places and collectibles, with your progress and what to find next.
+- **Dex and News:** every entry and news item is marked confirmed, expected or rumor, with its source.
+- **Your data stays yours:** progress lives on your device. No sign-up, no trackers.
 - Found a bug or a wrong fact? [Open an issue](https://github.com/rookdex/rookdex/issues).
 
 Code is MIT; guide text is CC BY-SA 4.0.

@@ -6,8 +6,8 @@ Rookdex is a free, open-source companion site for GTA VI, in English and Norwegi
 
 **Use it:** [rookdex.app](https://rookdex.app) · **Code:** [rookdex/rookdex](https://github.com/rookdex/rookdex)
 
-- **Tracker and dashboard:** animals, vehicles, places and collectibles, with your progress and what to find next.
-- **Dex and News:** every entry and news item is marked confirmed, expected or rumor, with its source.
+- **Tracker and dashboard:** vehicles, places, animals, activities and collectibles, with your progress and what to find next.
+- **Dex and News:** every entry is marked confirmed or expected, with its sources. News keeps confirmed facts apart from rumors.
 - **Your data stays yours:** progress lives on your device. No sign-up, no trackers.
 - Found a bug or a wrong fact? [Open an issue](https://github.com/rookdex/rookdex/issues).
 
